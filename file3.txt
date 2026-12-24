@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 latest master update
+=======
+change2
+>>>>>>> 75eea10 (change2)
