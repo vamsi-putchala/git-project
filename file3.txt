@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-latest master update
-=======
-change2
->>>>>>> 75eea10 (change2)
+ file 3 updated
