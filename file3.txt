@@ -1,7 +1,0 @@
-<<<<<<< HEAD
-updated file3
-=======
-change2
-change1
-change3
->>>>>>> afac9c8 (change3)
